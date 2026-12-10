@@ -151,14 +151,25 @@ details.bib pre {
 }
 .lec .title { font-weight: 600; font-size: 17px; }
 .lec .topics { color: var(--muted); font-size: 14px; margin: 2px 0 8px; }
-.lec .res { display: flex; flex-wrap: wrap; gap: 6px; }
-.lec .group { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-.lec .group + .group { margin-top: 6px; }
-.lec .group-label { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; min-width: 92px; }
-.chip.slides { background: var(--accent-soft); color: var(--accent); border-color: transparent; font-weight: 600; }
+/* lecture card: reading materials (strong) vs practice (quiet) */
+.lec .group { display: grid; grid-template-columns: 170px 1fr; gap: 6px 10px; align-items: center; }
+.lec .group + .group { margin-top: 8px; }
+.lec .group-label { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.lec .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip.primary { background: var(--accent); color: var(--bg); border-color: var(--accent); font-weight: 600; }
+.chip.primary:hover { color: var(--bg); filter: brightness(1.08); }
+.chip.reading { border-color: color-mix(in srgb, var(--accent) 45%, var(--border)); }
+.lec .practice {
+  margin-top: 12px; padding-top: 9px; border-top: 1px solid var(--border);
+  font-size: 13.5px; color: var(--muted); line-height: 1.7;
+}
+.lec .practice-label { font-weight: 600; margin-right: 4px; }
+.lec .practice a { color: var(--muted); text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 2px; }
+.lec .practice a:hover { color: var(--accent); text-decoration-color: currentColor; }
+.lec .practice .pitem + .pitem::before { content: " · "; margin: 0 4px; }
 @media (max-width: 560px) {
   .lec { grid-template-columns: 1fr; }
-  .lec .group-label { min-width: 0; width: 100%; }
+  .lec .group { grid-template-columns: 1fr; }
 }
 
 .table { width: 100%; border-collapse: collapse; font-size: 15px; }
