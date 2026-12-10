@@ -1,0 +1,187 @@
+/* ---------- Theme ---------- */
+:root {
+  --bg: #ffffff;
+  --bg-soft: #f6f7f9;
+  --text: #1f2328;
+  --muted: #5f6873;
+  --border: #e3e6ea;
+  --accent: #1f5fbf;
+  --accent-soft: #e8f0fc;
+  --chip-bg: #f1f3f6;
+  --radius: 10px;
+  --maxw: 960px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1216;
+    --bg-soft: #161a20;
+    --text: #e6e8eb;
+    --muted: #9aa3ad;
+    --border: #2a3038;
+    --accent: #6ea8ff;
+    --accent-soft: #1a2638;
+    --chip-bg: #1d232b;
+  }
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+img { max-width: 100%; display: block; }
+.wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 20px; }
+
+/* ---------- Top nav ---------- */
+.nav {
+  position: sticky; top: 0; z-index: 10;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+}
+.nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; gap: 16px; }
+.nav .brand { font-weight: 600; color: var(--text); white-space: nowrap; }
+.nav ul { list-style: none; display: flex; gap: 18px; margin: 0; padding: 0; overflow-x: auto; }
+.nav ul a { color: var(--muted); font-size: 15px; white-space: nowrap; }
+.nav ul a:hover { color: var(--accent); text-decoration: none; }
+
+/* ---------- Sections ---------- */
+section { padding: 36px 0 8px; }
+h2 {
+  font-size: 22px; font-weight: 650; margin: 0 0 18px;
+  padding-bottom: 8px; border-bottom: 1px solid var(--border);
+}
+h3 { font-size: 18px; margin: 28px 0 12px; }
+.muted { color: var(--muted); }
+.small { font-size: 14px; }
+
+/* ---------- Hero ---------- */
+.hero { display: grid; grid-template-columns: 1fr 200px; gap: 32px; align-items: start; padding-top: 44px; }
+.hero h1 { font-size: 34px; margin: 0 0 4px; font-weight: 700; }
+.hero .role { color: var(--muted); margin: 0 0 16px; }
+.hero .photo { border-radius: 14px; border: 1px solid var(--border); }
+.links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.links a {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 6px 12px; border: 1px solid var(--border); border-radius: 999px;
+  color: var(--text); font-size: 14px; background: var(--bg);
+}
+.links a:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+@media (max-width: 720px) {
+  .hero { grid-template-columns: 1fr; }
+  .hero .photo { max-width: 180px; order: -1; }
+}
+
+/* ---------- News ---------- */
+.news { list-style: none; margin: 0; padding: 0; }
+.news li { display: grid; grid-template-columns: 110px 1fr; gap: 12px; padding: 6px 0; }
+.news .date { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 15px; }
+
+/* ---------- Publications / theses ---------- */
+.pub { display: grid; grid-template-columns: 220px 1fr; gap: 22px; padding: 18px 0; border-bottom: 1px dashed var(--border); }
+.pub:last-child { border-bottom: 0; }
+.pub img { border-radius: 8px; border: 1px solid var(--border); background: #fff; }
+.pub .title { font-weight: 600; font-size: 17px; line-height: 1.35; }
+.pub .authors { margin: 4px 0; font-size: 15px; }
+.pub .authors b { font-weight: 650; }
+.pub .venue { font-style: italic; color: var(--muted); font-size: 15px; }
+.badge {
+  display: inline-block; font-style: normal; font-size: 12px; font-weight: 600;
+  padding: 1px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent);
+  margin-left: 6px; vertical-align: 1px;
+}
+.pub .actions { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+@media (max-width: 720px) { .pub { grid-template-columns: 1fr; } .pub img { max-width: 360px; } }
+
+details.bib { width: 100%; }
+details.bib summary { cursor: pointer; display: inline-block; list-style: none; }
+details.bib summary::-webkit-details-marker { display: none; }
+details.bib pre {
+  margin: 8px 0 0; padding: 12px; background: var(--bg-soft); border: 1px solid var(--border);
+  border-radius: 8px; font-size: 12.5px; overflow-x: auto; white-space: pre;
+}
+
+/* chips: buttons used for paper links and course resources */
+.chip, details.bib summary {
+  display: inline-flex; align-items: center; gap: 5px;
+  font-size: 13px; padding: 3px 10px; border-radius: 6px;
+  background: var(--chip-bg); color: var(--text); border: 1px solid var(--border);
+}
+.chip:hover, details.bib summary:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+.chip.soon { opacity: .45; pointer-events: none; }
+.chip.soon::after { content: "soon"; font-size: 10px; text-transform: uppercase; letter-spacing: .04em; margin-left: 2px; }
+
+/* ---------- Patents ---------- */
+.patents { list-style: none; margin: 0; padding: 0; }
+.patents li { padding: 12px 0; border-bottom: 1px dashed var(--border); }
+.patents li:last-child { border-bottom: 0; }
+.patents .title { font-weight: 600; }
+
+/* ---------- Teaching cards ---------- */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+.card {
+  border: 1px solid var(--border); border-radius: var(--radius); padding: 20px;
+  background: var(--bg-soft); display: flex; flex-direction: column; gap: 8px;
+}
+.card h3 { margin: 0; }
+.card .where { color: var(--muted); font-size: 14px; }
+.card .meta { font-size: 14px; }
+.card .go { margin-top: auto; padding-top: 8px; font-weight: 600; }
+
+/* ---------- Course page ---------- */
+.course-head { padding: 40px 0 8px; }
+.course-head h1 { font-size: 30px; margin: 0 0 6px; }
+.course-head .facts { display: flex; flex-wrap: wrap; gap: 6px 22px; color: var(--muted); font-size: 15px; margin-top: 10px; }
+.course-head .facts b { color: var(--text); font-weight: 600; }
+.legend { font-size: 14px; color: var(--muted); margin: -6px 0 14px; }
+
+.lectures { display: flex; flex-direction: column; gap: 12px; }
+.lec {
+  display: grid; grid-template-columns: 54px 1fr; gap: 14px;
+  border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; background: var(--bg);
+}
+.lec .num {
+  width: 44px; height: 44px; border-radius: 10px; background: var(--accent-soft); color: var(--accent);
+  display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 17px;
+}
+.lec .title { font-weight: 600; font-size: 17px; }
+.lec .topics { color: var(--muted); font-size: 14px; margin: 2px 0 8px; }
+.lec .res { display: flex; flex-wrap: wrap; gap: 6px; }
+.lec .group { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.lec .group + .group { margin-top: 6px; }
+.lec .group-label { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; min-width: 92px; }
+.chip.slides { background: var(--accent-soft); color: var(--accent); border-color: transparent; font-weight: 600; }
+@media (max-width: 560px) {
+  .lec { grid-template-columns: 1fr; }
+  .lec .group-label { min-width: 0; width: 100%; }
+}
+
+.table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.table th, .table td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+.table th { font-size: 13px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+
+.placeholder {
+  border: 1px dashed var(--border); border-radius: var(--radius); padding: 18px;
+  color: var(--muted); background: var(--bg-soft); font-size: 15px;
+}
+
+footer { border-top: 1px solid var(--border); margin-top: 48px; padding: 20px 0 40px; color: var(--muted); font-size: 14px; }
+.chip.video i { color: #e62117; }
+.table.papers td:first-child { width: 32px; }
+.table.papers td.nowrap { white-space: nowrap; }
+@media (max-width: 640px) { .table.papers th:last-child, .table.papers td:last-child { display: none; } }
+details.papers-toggle > summary {
+  cursor: pointer; display: inline-flex; align-items: center; gap: 6px; list-style: none;
+  font-size: 14px; padding: 6px 12px; border-radius: 8px;
+  background: var(--chip-bg); border: 1px solid var(--border); color: var(--text);
+}
+details.papers-toggle > summary::-webkit-details-marker { display: none; }
+details.papers-toggle > summary::before { content: "▸"; transition: transform .15s; }
+details.papers-toggle[open] > summary::before { transform: rotate(90deg); }
+details.papers-toggle > summary:hover { border-color: var(--accent); color: var(--accent); }
+details.papers-toggle[open] > summary { margin-bottom: 4px; }
