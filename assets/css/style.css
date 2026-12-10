@@ -185,3 +185,5 @@ details.papers-toggle > summary::before { content: "▸"; transition: transform 
 details.papers-toggle[open] > summary::before { transform: rotate(90deg); }
 details.papers-toggle > summary:hover { border-color: var(--accent); color: var(--accent); }
 details.papers-toggle[open] > summary { margin-bottom: 4px; }
+.theses { margin: 0; padding-left: 1.1em; }
+.theses li { padding: 3px 0; font-size: 15px; }
