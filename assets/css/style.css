@@ -64,7 +64,7 @@ h3 { font-size: 18px; margin: 28px 0 12px; }
 .hero { display: grid; grid-template-columns: 1fr 200px; gap: 32px; align-items: start; padding-top: 44px; }
 .hero h1 { font-size: 34px; margin: 0 0 4px; font-weight: 700; }
 .hero .role { color: var(--muted); margin: 0 0 16px; }
-.hero .photo { border-radius: 14px; border: 1px solid var(--border); }
+.hero .photo { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 14px; border: 1px solid var(--border); }
 .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
 .links a {
   display: inline-flex; align-items: center; gap: 6px;
