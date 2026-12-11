@@ -4,7 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Levon Khachatryan</title>
-  <meta name="description" content="Levon Khachatryan: Senior Machine Learning Scientist at Picsart AI Research and Computer Vision Lecturer at Yerevan State University. First author of Text2Video-Zero (ICCV 2023 Oral); research on image and video generation.">
+  <meta name="description" content="Levon Khachatryan: Senior Machine Learning Scientist at Picsart AI Research and Computer Vision Lecturer at Yerevan State University. Research on video generation, image and video editing, efficient diffusion models and segmentation.">
+  <link rel="canonical" href="https://levon-kh.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://levon-kh.github.io/">
+  <meta property="og:title" content="Levon Khachatryan">
+  <meta property="og:description" content="Senior Machine Learning Scientist at Picsart AI Research · Computer Vision Lecturer at Yerevan State University">
+  <meta property="og:image" content="https://levon-kh.github.io/assets/img/profile.jpg">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "Person", "name": "Levon Khachatryan", "url": "https://levon-kh.github.io/",
+   "image": "https://levon-kh.github.io/assets/img/profile.jpg", "jobTitle": "Senior Machine Learning Scientist",
+   "worksFor": {"@type": "Organization", "name": "Picsart"},
+   "alumniOf": {"@type": "CollegeOrUniversity", "name": "Yerevan State University"},
+   "sameAs": ["https://scholar.google.com/citations?user=CYcBf3IAAAAJ", "https://www.semanticscholar.org/author/Levon-Khachatryan/2212523911", "https://www.linkedin.com/in/levonkhachatryan/"]}
+  </script>
   <link rel="icon" type="image/x-icon" href="assets/idea.png">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css" integrity="sha512-xh6O/CkQoPOWDdYTDqeRdPCVd1SpvCA9XXcUnZS2FmJNp1coAFzvtCN9BmamE+4aHK8yyUHUSCcJHgXloTyT2A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link rel="stylesheet" href="assets/css/style.css">
@@ -58,7 +72,7 @@
         <a href="https://www.linkedin.com/in/levonkhachatryan/" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
       </div>
     </div>
-    <img class="photo" src="assets/img/profile.jpg" alt="Levon Khachatryan">
+    <img class="photo" src="assets/img/profile.jpg" width="751" height="751" alt="Levon Khachatryan">
   </section>
 
   <!-- ================= NEWS ================= -->
@@ -87,11 +101,10 @@
       <div class="card">
         <h3><a href="teaching/genai-cv/">Introduction to Generative AI in CV</a></h3>
         <div class="where">Picsart Academy &middot; Aug 2026</div>
-        <div class="meta">4 lectures, from autoencoders and VAEs to diffusion models (DDPM, DDIM), latent diffusion and the score-based perspective. Slides, lecture notes and video recordings.</div>
+        <div class="meta">4 lectures, from autoencoders and VAEs to diffusion models (DDPM, DDIM), latent diffusion and the score-based perspective. Slides, handouts and video recordings.</div>
         <a class="go" href="teaching/genai-cv/">Course materials &rarr;</a>
       </div>
     </div>
-
   </section>
 
   <!-- ================= PUBLICATIONS ================= -->
@@ -99,7 +112,7 @@
     <h2>Publications</h2>
 
     <div class="pub" id="rapid">
-      <img src="assets/img/publications/rapid.jpg" alt="RAPID teaser">
+      <img src="assets/img/publications/rapid.jpg" width="834" height="421" loading="lazy" alt="RAPID teaser">
       <div>
         <div class="title"><a href="assets/pdf/rapid_wacv2027.pdf" target="_blank">RAPID: Region-aware Attention-driven Token Pruning for Accelerated Inpainting Diffusion</a></div>
         <div class="authors">Eduard Danielyan, <b>Levon Khachatryan</b>, Shant Navasardyan</div>
@@ -117,33 +130,35 @@
     </div>
 
     <div class="pub" id="streamingt2v">
-      <img src="assets/img/publications/streaming_t2v.png" alt="StreamingT2V teaser">
+      <img src="assets/img/publications/streaming_t2v.jpg" width="720" height="448" loading="lazy" alt="StreamingT2V teaser">
       <div>
         <div class="title"><a href="https://arxiv.org/abs/2403.14773" target="_blank">StreamingT2V: Consistent, Dynamic, and Extendable Long Video Generation from Text</a></div>
         <div class="authors">Roberto Henschel*, <b>Levon Khachatryan*</b>, Daniil Hayrapetyan*, Hayk Poghosyan, Vahram Tadevosyan, Zhangyang Wang, Shant Navasardyan, Humphrey Shi</div>
         <div class="venue">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2025 <span class="badge">CVPR 2025</span></div>
         <div class="actions">
+          <a class="chip" href="https://arxiv.org/abs/2403.14773" target="_blank"><i class="fa-regular fa-file-pdf"></i> Paper</a>
           <a class="chip" href="https://streamingt2v.github.io/" target="_blank"><i class="fa-solid fa-globe"></i> Project Page</a>
           <a class="chip" href="https://github.com/Picsart-AI-Research/StreamingT2V" target="_blank"><i class="fa-brands fa-github"></i> Code</a>
           <a class="chip" href="https://huggingface.co/spaces/PAIR/StreamingT2V" target="_blank">🤗 Demo</a>
           <a class="chip" href="https://www.youtube.com/watch?v=GDPP0zmFmQg" target="_blank"><i class="fa-brands fa-youtube"></i> Video</a>
-          <details class="bib"><summary>BibTeX</summary><pre>@article{streamingt2v,
+          <details class="bib"><summary>BibTeX</summary><pre>@inproceedings{henschel2025streamingt2v,
   title={StreamingT2V: Consistent, Dynamic, and Extendable Long Video Generation from Text},
   author={Henschel, Roberto and Khachatryan, Levon and Hayrapetyan, Daniil and Poghosyan, Hayk and Tadevosyan, Vahram and Wang, Zhangyang and Navasardyan, Shant and Shi, Humphrey},
-  journal={arXiv preprint arXiv:2403.14773},
-  year={2024}
+  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year={2025}
 }</pre></details>
         </div>
       </div>
     </div>
 
     <div class="pub">
-      <img src="assets/img/publications/inter_seg.png" alt="Interactive segmentation teaser">
+      <img src="assets/img/publications/inter_seg.jpg" width="720" height="426" loading="lazy" alt="Interactive segmentation teaser">
       <div>
         <div class="title"><a href="https://openaccess.thecvf.com/content/WACV2024/papers/Atanyan_Continuous_Adaptation_for_Interactive_Segmentation_Using_Teacher-Student_Architecture_WACV_2024_paper.pdf" target="_blank">Continuous Adaptation for Interactive Segmentation Using Teacher-Student Architecture</a></div>
         <div class="authors">Barsegh Atanyan, <b>Levon Khachatryan</b>, Shant Navasardyan, Yunchao Wei, Humphrey Shi</div>
         <div class="venue">IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), 2024 <span class="badge">WACV 2024</span></div>
         <div class="actions">
+          <a class="chip" href="https://openaccess.thecvf.com/content/WACV2024/papers/Atanyan_Continuous_Adaptation_for_Interactive_Segmentation_Using_Teacher-Student_Architecture_WACV_2024_paper.pdf" target="_blank"><i class="fa-regular fa-file-pdf"></i> Paper</a>
           <a class="chip" href="https://openaccess.thecvf.com/content/WACV2024/supplemental/Atanyan_Continuous_Adaptation_for_WACV_2024_supplemental.pdf" target="_blank"><i class="fa-regular fa-file-pdf"></i> Supplemental</a>
           <details class="bib"><summary>BibTeX</summary><pre>@InProceedings{Atanyan_2024_WACV,
   author    = {Atanyan, Barsegh and Khachatryan, Levon and Navasardyan, Shant and Wei, Yunchao and Shi, Humphrey},
@@ -158,20 +173,21 @@
     </div>
 
     <div class="pub" id="text2video-zero">
-      <img src="assets/img/publications/t2v0.png" alt="Text2Video-Zero teaser">
+      <img src="assets/img/publications/t2v0.jpg" width="720" height="421" loading="lazy" alt="Text2Video-Zero teaser">
       <div>
         <div class="title"><a href="https://arxiv.org/pdf/2303.13439.pdf" target="_blank">Text2Video-Zero: Text-to-Image Diffusion Models are Zero-Shot Video Generators</a></div>
         <div class="authors"><b>Levon Khachatryan*</b>, Andranik Movsisyan*, Vahram Tadevosyan*, Roberto Henschel*, Zhangyang Wang, Shant Navasardyan, Humphrey Shi</div>
         <div class="venue">IEEE/CVF International Conference on Computer Vision (ICCV), 2023 <span class="badge">ICCV 2023 Oral</span></div>
         <div class="actions">
+          <a class="chip" href="https://arxiv.org/abs/2303.13439" target="_blank"><i class="fa-regular fa-file-pdf"></i> Paper</a>
           <a class="chip" href="https://text2video-zero.github.io/" target="_blank"><i class="fa-solid fa-globe"></i> Project Page</a>
           <a class="chip" href="https://github.com/Picsart-AI-Research/Text2Video-Zero" target="_blank"><i class="fa-brands fa-github"></i> Code</a>
           <a class="chip" href="https://huggingface.co/spaces/PAIR/Text2Video-Zero" target="_blank">🤗 Demo</a>
           <a class="chip" href="https://www.dropbox.com/s/uv90mi2z598olsq/Text2Video-Zero.MP4?dl=0" target="_blank"><i class="fa-solid fa-film"></i> Video</a>
-          <details class="bib"><summary>BibTeX</summary><pre>@article{text2video-zero,
+          <details class="bib"><summary>BibTeX</summary><pre>@inproceedings{khachatryan2023text2video,
   title={Text2Video-Zero: Text-to-Image Diffusion Models are Zero-Shot Video Generators},
   author={Khachatryan, Levon and Movsisyan, Andranik and Tadevosyan, Vahram and Henschel, Roberto and Wang, Zhangyang and Navasardyan, Shant and Shi, Humphrey},
-  journal={arXiv preprint arXiv:2303.13439},
+  booktitle={Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},
   year={2023}
 }</pre></details>
         </div>
@@ -179,12 +195,13 @@
     </div>
 
     <div class="pub">
-      <img src="assets/img/publications/face_clip.png" alt="FaceCLIP teaser">
+      <img src="assets/img/publications/face_clip.jpg" width="720" height="265" loading="lazy" alt="FaceCLIP teaser">
       <div>
         <div class="title"><a href="https://ieeexplore.ieee.org/document/10310257" target="_blank">FaceCLIP: Facial Image-to-Video Translation via A Brief Text Description</a></div>
         <div class="authors">Jiayi Guo, Hayk Manukyan, Chenyu Yang, Chaofei Wang, <b>Levon Khachatryan</b>, Shant Navasardyan, Shiji Song, Humphrey Shi, Gao Huang</div>
         <div class="venue">IEEE Transactions on Circuits and Systems for Video Technology (TCSVT), 2023 <span class="badge">TCSVT</span></div>
         <div class="actions">
+          <a class="chip" href="https://ieeexplore.ieee.org/document/10310257" target="_blank"><i class="fa-regular fa-file-pdf"></i> Paper</a>
           <details class="bib"><summary>BibTeX</summary><pre>@ARTICLE{10310257,
   author={Guo, Jiayi and Manukyan, Hayk and Yang, Chenyu and Wang, Chaofei and Khachatryan, Levon and Navasardyan, Shant and Song, Shiji and Shi, Humphrey and Huang, Gao},
   journal={IEEE Transactions on Circuits and Systems for Video Technology},
@@ -198,12 +215,13 @@
     </div>
 
     <div class="pub">
-      <img src="assets/img/publications/sod.png" alt="Salient object detection teaser">
+      <img src="assets/img/publications/sod.jpg" width="720" height="337" loading="lazy" alt="Salient object detection teaser">
       <div>
         <div class="title"><a href="https://ieeexplore.ieee.org/abstract/document/10183835" target="_blank">Collaborative Content-Dependent Modeling: A Return to the Roots of Salient Object Detection</a></div>
         <div class="authors">Siyu Jiao, Vidit Goel, Shant Navasardyan, Zongxin Yang, <b>Levon Khachatryan</b>, Yi Yang, Yunchao Wei, Yao Zhao, Humphrey Shi</div>
         <div class="venue">IEEE Transactions on Image Processing (TIP), 2023 <span class="badge">TIP</span></div>
         <div class="actions">
+          <a class="chip" href="https://ieeexplore.ieee.org/abstract/document/10183835" target="_blank"><i class="fa-regular fa-file-pdf"></i> Paper</a>
           <details class="bib"><summary>BibTeX</summary><pre>@ARTICLE{10183835,
   author={Jiao, Siyu and Goel, Vidit and Navasardyan, Shant and Yang, Zongxin and Khachatryan, Levon and Yang, Yi and Wei, Yunchao and Zhao, Yao and Shi, Humphrey},
   journal={IEEE Transactions on Image Processing},
@@ -258,8 +276,6 @@
       <li><a href="https://multi-concept-diffusion-customization.github.io/" target="_blank">Multi-Concept Customization of Diffusion Models</a> <span class="muted">— Mariam Gasoyan</span></li>
     </ul>
   </section>
-
-
 
 </main>
 
