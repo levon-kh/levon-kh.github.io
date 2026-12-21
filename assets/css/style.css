@@ -168,7 +168,8 @@ details.bib pre {
 .lec .practice a:hover { color: var(--accent); text-decoration-color: currentColor; }
 .lec .practice .pitem + .pitem::before { content: " · "; margin: 0 4px; }
 @media (max-width: 560px) {
-  .lec { grid-template-columns: 1fr; }
+  .lec { grid-template-columns: 34px 1fr; gap: 10px; padding: 12px; }
+  .lec .num { width: 34px; height: 34px; font-size: 15px; border-radius: 8px; }
   .lec .group { grid-template-columns: 1fr; }
 }
 
@@ -198,3 +199,26 @@ details.papers-toggle > summary:hover { border-color: var(--accent); color: var(
 details.papers-toggle[open] > summary { margin-bottom: 4px; }
 .theses { margin: 0; padding-left: 1.1em; }
 .theses li { padding: 3px 0; font-size: 15px; }
+/* a missing task notebook on the practice line: greyed, marked "soon" */
+.lec .practice a.soon { opacity: .55; text-decoration: none; cursor: default; }
+.lec .practice a.soon::after { content: " soon"; font-size: 10px; text-transform: uppercase; letter-spacing: .04em; }
+.actions-row { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; }
+
+/* publications: equal-contribution note, author role, impact line */
+.pub-note { margin: -10px 0 4px; }
+.pub .impact { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 3px; font-size: 13.5px; color: var(--muted); }
+.pub .impact i { color: #d4a72c; }
+/* footer */
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; }
+.foot-links { display: flex; gap: 14px; font-size: 17px; }
+.foot-links a { color: var(--muted); }
+.foot-links a:hover { color: var(--accent); text-decoration: none; }
+
+/* phones: the menu fits without the name (the page header shows it); news dates above the text */
+@media (max-width: 600px) {
+  .nav .brand { display: none; }
+  .nav .wrap { justify-content: center; }
+  .nav ul { gap: 16px; }
+  .news li { grid-template-columns: 1fr; gap: 0; padding: 7px 0; }
+  .news .date { font-size: 13px; }
+}
