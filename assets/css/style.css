@@ -186,7 +186,6 @@ footer { border-top: 1px solid var(--border); margin-top: 48px; padding: 20px 0 
 .chip.video i { color: #e62117; }
 .table.papers td:first-child { width: 32px; }
 .table.papers td.nowrap { white-space: nowrap; }
-@media (max-width: 640px) { .table.papers th:last-child, .table.papers td:last-child { display: none; } }
 details.papers-toggle > summary {
   cursor: pointer; display: inline-flex; align-items: center; gap: 6px; list-style: none;
   font-size: 14px; padding: 6px 12px; border-radius: 8px;
@@ -238,4 +237,8 @@ details.qs > summary:hover { color: var(--accent); }
 details.qs ol { margin: 6px 0 4px; padding-left: 1.3em; font-size: 14px; }
 details.qs li { padding: 3px 0; }
 details.qs .qtype { display: block; font-size: 11.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
-@media (max-width: 640px) { .table.papers th:nth-child(3), .table.papers td:nth-child(3) { display: none; } }
+@media (max-width: 640px) { .table.papers th:nth-child(3), .table.papers td:nth-child(3) { display: none; } }  /* venue hidden on phones */
+/* paper tables: the same column widths in every group, so the venue column lines up */
+.table.papers { table-layout: fixed; }
+.table.papers th:first-child, .table.papers td:first-child { width: 40px; }
+.table.papers th:nth-child(3), .table.papers td:nth-child(3) { width: 190px; }
