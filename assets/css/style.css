@@ -222,3 +222,20 @@ details.papers-toggle[open] > summary { margin-bottom: 4px; }
   .news li { grid-template-columns: 1fr; gap: 0; padding: 7px 0; }
   .news .date { font-size: 13px; }
 }
+
+/* final project: grading tables and the questions under each paper */
+.grading { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 6px 24px; margin: 6px 0 4px; }
+.table.grade { font-size: 14px; }
+.table.grade th { text-transform: none; letter-spacing: 0; font-size: 14px; color: var(--text); }
+.table.grade td { padding: 5px 10px; }
+.table.grade td:last-child { text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; width: 48px; }
+details.qs { margin-top: 4px; }
+details.qs > summary { cursor: pointer; display: inline-block; font-size: 12.5px; color: var(--muted); list-style: none; }
+details.qs > summary::-webkit-details-marker { display: none; }
+details.qs > summary::before { content: "▸ "; }
+details.qs[open] > summary::before { content: "▾ "; }
+details.qs > summary:hover { color: var(--accent); }
+details.qs ol { margin: 6px 0 4px; padding-left: 1.3em; font-size: 14px; }
+details.qs li { padding: 3px 0; }
+details.qs .qtype { display: block; font-size: 11.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+@media (max-width: 640px) { .table.papers th:nth-child(3), .table.papers td:nth-child(3) { display: none; } }
